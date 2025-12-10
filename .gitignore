@@ -1,0 +1,7 @@
+# Ignorer les scripts JS spécifiques
+assets/js/404-error.js
+assets/js/jquery.min.js
+assets/js/main.js
+assets/js/swiper-bundle.min.js
+assets/js/tilt.jquery.min.js
+assets/js/typed.js
