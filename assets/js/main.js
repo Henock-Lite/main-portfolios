@@ -31,8 +31,7 @@ form.addEventListener("submit", function (e) {
       }, 4000);
     })
     .catch((error) => {
-      alertBox.textContent =
-        "Une erreur est survenue. Réessaie.";
+      alertBox.textContent = "Une erreur est survenue. Réessaie.";
       alertBox.style.color = "red";
       alertBox.style.display = "block"; // <--- afficher l'alerte
 
@@ -43,7 +42,6 @@ form.addEventListener("submit", function (e) {
       console.error(error);
     });
 });
-
 
 // FORM BORDERS
 $("#contact-form input,#contact-form textarea").on("input focusin", (e) => {
@@ -202,10 +200,10 @@ const getCurrentIcon = () =>
 
 if (selectedTheme) {
   document.body.classList[selectedTheme === "dark" ? "add" : "remove"](
-    darkTheme
+    darkTheme,
   );
   themeButton.classList[selectedIcon === "uil-moon" ? "add" : "remove"](
-    iconTheme
+    iconTheme,
   );
 }
 
@@ -221,11 +219,16 @@ themeButton.addEventListener("click", () => {
 
 // Typing Animation using Typed JS
 var typed = new Typed(".type", {
-  strings: ["Software", "Junior", "Fullstack", "Freelancer"],
+  strings: [
+    "Développeur Full-Stack",
+    "Futur Ingénieur Cyber",
+    "Passionné d'Innovation",
+  ],
   smartBackspace: true,
   startDelay: 1000,
   typeSpeed: 130,
-  backDelay: 1000,
+  backDelay: 2000,
   backSpeed: 60,
   loop: true,
+  cursorChar: "_",
 });
